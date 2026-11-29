@@ -5,7 +5,9 @@
  Integrace překladového modulu a finální propojení celého nástroje do jednoho celku.
 
  # Stáhnutí a spuštění
+ ```shell
 python -m pip install -r requirements.txt
 cd kaos
 uv sync
 uv run kaos
+```
