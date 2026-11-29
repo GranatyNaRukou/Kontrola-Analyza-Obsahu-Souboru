@@ -3,3 +3,9 @@
  Vývoj základního skriptu pro bezpečné načítání vstupních souborů.
  Vytvoření vlastního analytického modulu pro lokální vyhledávání nebezpečného obsahu (statická analýza) a stanovení míry rizika.
  Integrace překladového modulu a finální propojení celého nástroje do jednoho celku.
+
+ # Stáhnutí a spuštění
+python -m pip install -r requirements.txt
+cd kaos
+uv sync
+uv run kaos
