@@ -1,0 +1,1 @@
+# Úložiště pro .txt soubory
