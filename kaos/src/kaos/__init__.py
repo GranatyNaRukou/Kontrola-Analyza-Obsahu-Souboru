@@ -1,6 +1,6 @@
 import argparse
 import sys
-
+import re
 
 from .services import file_reader as fr
 from .services import lang_det as ld
@@ -16,9 +16,15 @@ def main() -> int:
     print("Hello from kaos!", args.file)
 
     try:
-        text = fr.read_txt(args.file)
+
+        if args.file.endswith(".txt"):
+            text = fr.read_txt(args.file)
+        elif args.file.endswith(".pdf"):
+            text = fr.read_pdf(args.file)
+
         print(text)
-        print(ld.detect(text))
+        print(ld.detect(str(text)))
+
     except fr.CustomException as e:
         print(e)
 
