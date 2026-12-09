@@ -1,1 +1,1 @@
-from . import file_reader
+from . import file_reader, lang_det
