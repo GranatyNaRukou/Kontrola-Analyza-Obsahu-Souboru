@@ -25,6 +25,6 @@ def main() -> int:
         print(text)
         print(ld.detect(str(text)))
 
-    except fr.CustomException as e:
+    except FileNotFoundError as e:
         print(e)
 

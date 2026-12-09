@@ -6,7 +6,7 @@ class CustomException(Exception):
     """neviiiim"""
 
 
-    
+
 def read_pdf(file_name: str) -> list:
     path = Path(file_name)
     try:
@@ -18,10 +18,11 @@ def read_pdf(file_name: str) -> list:
             page = reader.pages[i]
             text_on_page_by_index.append(page.extract_text())
 
+        print("Reading file:")
         return text_on_page_by_index
             
     except FileNotFoundError as e:
-        print(f"more error: {e}")
+        raise FileNotFoundError(f"Soubor neexistuje: {path}")
 
 
 
@@ -31,5 +32,5 @@ def read_txt(file_name: str) -> str:
         print("Reading file:")
         return path.read_text(encoding="utf-8")
     except FileNotFoundError as e:
-        raise CustomException(f"Soubor neexistuje: {path}")
+        raise FileNotFoundError(f"Soubor neexistuje: {path}")
 
